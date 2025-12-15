@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+	<bean id="st" class="com.cbit.springcore_app2.Student">
+	
+	
+		<!-- <property name="id" value="12345"></property>
+		<property name="name" value="Naresh"></property>
+		<property name="subjects">
+			<set>
+				<value>Hindi</value>
+				<value>Social</value>
+				<value>English</value>
+				<value>Science</value>
+			</set>
+		</property>
+		<property name="marks">
+			<map>
+				<entry key="Hindi">
+					<value>80</value>
+				</entry>
+				<entry key="Social">
+					<value>75</value>
+				</entry>
+				<entry key="English">
+					<value>87</value>
+				</entry>
+				<entry key="Science">
+					<value>90</value>
+				</entry>
+			</map>
+		</property>
+ -->
+		<constructor-arg name="id" value="09876"></constructor-arg>
+		<constructor-arg name="name" value="Suresh"></constructor-arg>
+		<constructor-arg name="subjects">
+			<set>
+				<value>Maths</value>
+				<value>Social</value>
+				<value>English</value>
+				<value>Maths</value>
+			</set>
+		</constructor-arg>
+		<constructor-arg name="marks">
+			<map>
+				<entry key="Maths">
+					<value>80</value>
+				</entry>
+				<entry key="Social">
+					<value>87</value>
+				</entry>
+				<entry key="English">
+					<value>90</value>
+				</entry>
+			</map>
+		</constructor-arg>
+
+
+	</bean>
+
+</beans>        

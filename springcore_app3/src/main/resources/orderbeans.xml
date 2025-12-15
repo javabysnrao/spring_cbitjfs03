@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+   <bean id="ordr" class="com.cbit.springcore_app3.Order" autowire="byType">
+      <property name="orderId" value="63272828"></property>
+      <property name="itemName" value="Laptop"></property>
+      <property name="itemQty" value="1"></property>
+      <property name="itemPrice" value="55000"></property>
+   </bean>
+   
+   <bean id="sa" class="com.cbit.springcore_app3.ShippingAddress">
+       <property name="doorNo" value="6-73/8"></property>
+       <property name="city" value="Hyderabad"></property>
+       <property name="state" value="Telangana"></property>
+       <property name="pincode" value="500072"></property>
+   </bean>
+  
+
+</beans>

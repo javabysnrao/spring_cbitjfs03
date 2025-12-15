@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+        
+        <bean id="sc" class="com.cbit.springcore_strategydp.beans.ShoppingCart">
+          <property name="courier" ref="ie"></property>
+        </bean>
+        
+        <bean id="dtdc" class="com.cbit.springcore_strategydp.beans.DTDC"></bean>
+        
+        <bean id="blueDart" class="com.cbit.springcore_strategydp.beans.BlueDart"></bean>
+        
+        <bean id="ie" class="com.cbit.springcore_strategydp.beans.IndainExpress"></bean>
+        
+</beans>        
